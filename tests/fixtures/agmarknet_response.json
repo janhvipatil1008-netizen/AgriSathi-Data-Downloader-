@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "count": 3,
+  "records": [
+    {
+      "State": "Maharashtra",
+      "District": "Pune",
+      "Market": "Pune",
+      "Commodity": "Onion",
+      "Variety": "Local",
+      "Arrival_Date": "18/04/2026",
+      "Min_x0020_Price": "800",
+      "Max_x0020_Price": "1200",
+      "Modal_x0020_Price": "1000"
+    },
+    {
+      "State": "Maharashtra",
+      "District": "Nashik",
+      "Market": "Lasalgaon",
+      "Commodity": "Onion",
+      "Variety": "Red",
+      "Arrival_Date": "18/04/2026",
+      "Min_x0020_Price": "750",
+      "Max_x0020_Price": "1100",
+      "Modal_x0020_Price": "950"
+    },
+    {
+      "State": "Maharashtra",
+      "District": "Nagpur",
+      "Market": "Nagpur",
+      "Commodity": "Tomato",
+      "Variety": "Local",
+      "Arrival_Date": "18/04/2026",
+      "Min_x0020_Price": "500",
+      "Max_x0020_Price": "900",
+      "Modal_x0020_Price": "700"
+    }
+  ]
+}

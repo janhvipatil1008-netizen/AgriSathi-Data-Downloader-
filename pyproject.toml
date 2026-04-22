@@ -1,0 +1,57 @@
+[project]
+name = "agrisathi-data-pipeline"
+version = "0.1.0"
+description = "Multi-source Maharashtra agricultural data pipeline for AgriSathi RAG system"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "tenacity>=8.3",
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "pandera>=0.20",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "structlog>=24.1",
+    "rapidfuzz>=3.9",
+    "beautifulsoup4>=4.12",
+    "html2text>=2024.2",
+    "pdfplumber>=0.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-cov",
+    "respx>=0.21",
+    "hypothesis>=6.100",
+    "ruff>=0.4",
+    "anyio[trio]",
+]
+rag = [
+    "chromadb>=0.5",
+    "sentence-transformers>=3.0",
+    "tiktoken>=0.7",
+    "numpy>=1.26",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "TCH"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short -q"
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["tests/*"]
